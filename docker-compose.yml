@@ -1,0 +1,12 @@
+services:
+  ingest:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - chroma_data:/app/chroma_db
+    command: ["--data-dir", "data", "--backend", "sentence-transformers"]
+
+volumes:
+  chroma_data:

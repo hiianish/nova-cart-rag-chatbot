@@ -1,0 +1,42 @@
+[
+  {
+    "report_id": "SQR-001",
+    "supplier_id": "SUP-100",
+    "supplier_name": "TechParts Ltd",
+    "product_id": "P-2001",
+    "product_name": "Wireless Earbuds X200",
+    "month": "2025-10",
+    "defect_rate_percent": 1.2,
+    "notes": "Standard QA pass rate, within acceptable range (<2%)."
+  },
+  {
+    "report_id": "SQR-002",
+    "supplier_id": "SUP-100",
+    "supplier_name": "TechParts Ltd",
+    "product_id": "P-2001",
+    "product_name": "Wireless Earbuds X200",
+    "month": "2025-11",
+    "defect_rate_percent": 8.7,
+    "notes": "Significant spike in defect rate traced to a new component batch (charging case hinge) introduced in early November. Root cause under investigation with supplier. Cracked casings and battery contact failures are the dominant defect types this month."
+  },
+  {
+    "report_id": "SQR-003",
+    "supplier_id": "SUP-101",
+    "supplier_name": "GlobalPack Inc",
+    "product_id": "P-2002",
+    "product_name": "Smart Blender Pro",
+    "month": "2025-11",
+    "defect_rate_percent": 1.4,
+    "notes": "No notable quality issues this period."
+  },
+  {
+    "report_id": "SQR-004",
+    "supplier_id": "SUP-102",
+    "supplier_name": "QuickAssemble Co",
+    "product_id": "P-2003",
+    "product_name": "LED Desk Lamp",
+    "month": "2025-10",
+    "defect_rate_percent": 0.9,
+    "notes": "Stable quality, no action needed."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "campaign_id": "CMP-501",
+    "name": "Black Friday Electronics Push",
+    "channel": "email + paid social",
+    "start_date": "2025-11-20",
+    "end_date": "2025-11-30",
+    "spend_usd": 45000,
+    "affected_products": ["P-2001", "P-2002"],
+    "notes": "Promotional discount of 15% on Wireless Earbuds X200 and Smart Blender Pro across all regions, launched to drive Q4 volume."
+  },
+  {
+    "campaign_id": "CMP-495",
+    "name": "October Home Essentials Bundle",
+    "channel": "paid social",
+    "start_date": "2025-10-05",
+    "end_date": "2025-10-19",
+    "spend_usd": 12000,
+    "affected_products": ["P-2003"],
+    "notes": "Bundle promotion for LED Desk Lamp, standard seasonal push."
+  }
+]

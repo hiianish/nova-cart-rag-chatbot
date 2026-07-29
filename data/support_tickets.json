@@ -1,0 +1,47 @@
+[
+  {
+    "ticket_id": "TKT-3001",
+    "customer_id": "CUST-5001",
+    "order_id": "ORD-10001",
+    "date": "2025-11-09",
+    "channel": "email",
+    "issue_summary": "Customer reports earbuds arrived with a cracked charging case, right earbud does not sit properly.",
+    "resolution": "Escalated to refunds team, replacement declined due to stock shortage of P-2001."
+  },
+  {
+    "ticket_id": "TKT-3002",
+    "customer_id": "CUST-5002",
+    "order_id": "ORD-10002",
+    "date": "2025-11-11",
+    "channel": "chat",
+    "issue_summary": "Left earbud has no sound, customer suspects manufacturing defect, mentions box looked 'roughly packed'.",
+    "resolution": "Refund initiated."
+  },
+  {
+    "ticket_id": "TKT-3003",
+    "customer_id": "CUST-5003",
+    "order_id": "ORD-10003",
+    "date": "2025-11-14",
+    "channel": "phone",
+    "issue_summary": "Customer ordered 3 units, 2 do not hold a charge past 20 minutes. Asking if this is a known batch issue.",
+    "resolution": "Agent noted this is the third similar ticket this week for the same product/warehouse combo; flagged to supervisor."
+  },
+  {
+    "ticket_id": "TKT-3004",
+    "customer_id": "CUST-5006",
+    "order_id": "ORD-10006",
+    "date": "2025-10-21",
+    "channel": "email",
+    "issue_summary": "Customer requesting refund, simply changed their mind about the desk lamp.",
+    "resolution": "Refund approved per standard policy, no product issue."
+  },
+  {
+    "ticket_id": "TKT-3005",
+    "customer_id": "CUST-5004",
+    "order_id": "ORD-10004",
+    "date": "2025-11-16",
+    "channel": "chat",
+    "issue_summary": "Box arrived visibly crushed on one side, earbud casing snapped in half.",
+    "resolution": "Refund pending, flagged for warehouse packaging review."
+  }
+]

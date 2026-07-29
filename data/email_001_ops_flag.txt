@@ -1,0 +1,18 @@
+From: Priya Nair <priya.nair@novacart-ops.com>
+To: warehouse-chi-team@novacart-ops.com
+Date: 2025-11-15
+Subject: Rising defect complaints - Wireless Earbuds X200 (CHI-02)
+
+Team,
+
+I've now seen four support tickets in the past two weeks (TKT-3001, 3002, 3003, 3005)
+all related to Wireless Earbuds X200 shipped out of Chicago. Common thread: cracked
+casings, hinge failures, and battery contact issues. All of them trace back to inbound
+shipments flagged "damaged_on_arrival" in our warehouse logs.
+
+Can someone pull the latest supplier quality numbers for TechParts (SUP-100)? I want to
+know if this is a packaging problem on our end or something upstream with their
+component batch before we escalate to the account manager.
+
+Thanks,
+Priya

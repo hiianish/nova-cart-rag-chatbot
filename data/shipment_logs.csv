@@ -1,0 +1,7 @@
+shipment_id,warehouse_id,order_id,dispatch_date,arrival_date,delay_days,condition_flag,notes
+SHP-7001,CHI-02,ORD-10001,2025-11-04,2025-11-07,1,damaged_on_arrival,Inbound pallet from TechParts batch TP-B1188 showed crushed corner units
+SHP-7002,CHI-02,ORD-10002,2025-11-06,2025-11-08,0,damaged_on_arrival,Unit from same TechParts batch TP-B1188, casing hinge failure noted by inbound QA
+SHP-7003,CHI-02,ORD-10003,2025-11-09,2025-11-12,1,damaged_on_arrival,Multiple units flagged, batch TP-B1188, forwarded to supplier quality team
+SHP-7004,CHI-02,ORD-10004,2025-11-12,2025-11-16,2,damaged_on_arrival,Outer box compression damage, batch TP-B1188 packaging inconsistent with prior batches
+SHP-7005,DAL-03,ORD-10005,2025-11-07,2025-11-09,0,ok,No issues reported
+SHP-7006,NY-01,ORD-10006,2025-10-15,2025-10-17,0,ok,Standard delivery, no defects

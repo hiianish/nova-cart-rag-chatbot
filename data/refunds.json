@@ -1,0 +1,55 @@
+[
+  {
+    "refund_id": "REF-9001",
+    "order_id": "ORD-10001",
+    "reason": "Item arrived damaged - earbud casing cracked",
+    "amount_usd": 139.98,
+    "date": "2025-11-10",
+    "status": "approved",
+    "warehouse_id": "CHI-02"
+  },
+  {
+    "refund_id": "REF-9002",
+    "order_id": "ORD-10002",
+    "reason": "One earbud not powering on, suspected defect",
+    "amount_usd": 69.99,
+    "date": "2025-11-12",
+    "status": "approved",
+    "warehouse_id": "CHI-02"
+  },
+  {
+    "refund_id": "REF-9003",
+    "order_id": "ORD-10003",
+    "reason": "2 of 3 units defective on arrival, battery not charging",
+    "amount_usd": 139.98,
+    "date": "2025-11-15",
+    "status": "approved"
+  },
+  {
+    "refund_id": "REF-9004",
+    "order_id": "ORD-10004",
+    "reason": "Product damaged in shipping box, foam packaging torn",
+    "amount_usd": 69.99,
+    "date": "2025-11-17",
+    "status": "pending",
+    "warehouse_id": "CHI-02"
+  },
+  {
+    "refund_id": "REF-9005",
+    "order_id": "ORD-10006",
+    "reason": "Customer changed mind, lamp not needed",
+    "amount_usd": 24.99,
+    "date": "2025-10-20",
+    "status": "approved",
+    "warehouse_id": "NY-01"
+  },
+  {
+    "refund_id": "REF-9003",
+    "order_id": "ORD-10003",
+    "reason": "2 of 3 units defective on arrival, battery not charging",
+    "amount_usd": 139.98,
+    "date": "2025-11-16",
+    "status": "approved",
+    "warehouse_id": "CHI-02"
+  }
+]

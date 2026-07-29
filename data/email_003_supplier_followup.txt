@@ -1,0 +1,16 @@
+From: Diego Alvarez <diego.alvarez@novacart-supplyops.com>
+To: priya.nair@novacart-ops.com
+Date: 2025-11-18
+Subject: Fwd: TechParts Nov quality report - confirmed spike
+
+Priya,
+
+Confirmed with the supplier quality team - TechParts' defect rate for the X200 charging
+case component jumped from 1.2% in October to 8.7% in November, tied to a new hinge
+component batch (TP-B1188). This lines up exactly with the CHI-02 shipment damage flags
+and the refund/ticket spike you flagged last week.
+
+We're pausing further TP-B1188 inbound receiving at CHI-02 until TechParts confirms a
+fix. I'll loop in procurement re: alternate sourcing if this isn't resolved by end of month.
+
+Diego
