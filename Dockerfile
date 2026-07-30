@@ -2,6 +2,7 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
+# System deps needed by sentence-transformers/torch wheels
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
@@ -11,9 +12,14 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
+# Pre-download the embedding model at build time so the container has no
+# first-run network dependency (comment out if you'd rather fetch lazily).
 RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
 
 ENV CHROMA_PERSIST_DIR=/app/chroma_db
+EXPOSE 8000
 VOLUME ["/app/chroma_db"]
 
-ENTRYPOINT ["python", "-m", "src.ingest"]
+# Default to running ingestion; docker-compose overrides `command` per
+# service (ingest vs. api) so this only matters for a bare `docker run`.
+CMD ["python", "-m", "src.ingest"]

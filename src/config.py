@@ -1,4 +1,7 @@
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 DATA_DIR = os.getenv("DATA_DIR", "data")
 TEXT_FIELD = os.getenv("TEXT_FIELD", "text")
@@ -34,3 +37,4 @@ COLLECTION_NAME = os.getenv("COLLECTION_NAME", "novacart_docs")
 DISTANCE_METRIC = os.getenv("DISTANCE_METRIC", "cosine")  
 
 EMBED_BATCH_SIZE = int(os.getenv("EMBED_BATCH_SIZE", "64"))
+HF_TOKEN = os.getenv("HF_TOKEN")
